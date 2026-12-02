@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Tourist Places Search and Ranking System</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <!-- Navigation Bar -->
+
+    <header>
+
+        <nav class="navbar">
+
+            <h2>Tourism Explorer</h2>
+
+            <ul>
+                <li><a href="#">Home</a></li>
+                <li><a href="#search">Explore</a></li>
+                <li><a href="#about">About</a></li>
+            </ul>
+
+        </nav>
+
+    </header>
+
+
+    <!-- Main Heading -->
+
+    <section class="hero">
+
+        <h1>Discover Beautiful Karnataka</h1>
+
+        <p>
+            Explore tourist destinations and find
+            the best places for your next journey.
+        </p>
+
+    </section>
+
+
+    <!-- Search Section -->
+
+    <section class="search-section" id="search">
+
+        <h2>Find Your Favourite Destination</h2>
+
+        <input
+            type="text"
+            id="searchInput"
+            placeholder="Search tourist places..."
+        >
+
+        <button onclick="searchPlaces()">
+            Search
+        </button>
+
+    </section>
+
+
+    <!-- Filter Section -->
+
+    <section class="filter-section">
+
+        <h2>Filter Tourist Places</h2>
+
+        <div class="filters">
+
+            <select id="categoryFilter">
+
+                <option value="">All Categories</option>
+
+                <option value="Historical">Historical</option>
+
+                <option value="Hill Station">Hill Station</option>
+
+                <option value="Beach">Beach</option>
+
+                <option value="Garden">Garden</option>
+
+                <option value="Park">Park</option>
+
+                <option value="Waterfall">Waterfall</option>
+
+                <option value="Temple">Temple</option>
+
+                <option value="Wildlife">Wildlife</option>
+
+                <option value="Adventure">Adventure</option>
+
+            </select>
+
+
+            <select id="locationFilter">
+
+                <option value="">All Locations</option>
+
+                <option value="Mysuru">Mysuru</option>
+
+                <option value="Kodagu">Kodagu</option>
+
+                <option value="Hassan">Hassan</option>
+
+                <option value="Bengaluru">Bengaluru</option>
+
+                <option value="Gokarna">Gokarna</option>
+
+            </select>
+
+
+            <select id="budgetFilter">
+
+                <option value="">Any Budget</option>
+
+                <option value="500">Below ₹500</option>
+
+                <option value="1000">Below ₹1000</option>
+
+                <option value="1500">Below ₹1500</option>
+
+                <option value="2000">Below ₹2000</option>
+
+            </select>
+
+
+            <select id="ratingFilter">
+
+                <option value="">Any Rating</option>
+
+                <option value="4">4.0 and above</option>
+
+                <option value="4.5">4.5 and above</option>
+
+                <option value="4.8">4.8 and above</option>
+
+            </select>
+
+        </div>
+
+
+        <button onclick="applyFilters()">
+            Apply Filters
+        </button>
+
+        <button onclick="clearFilters()">
+            Clear Filters
+        </button>
+
+    </section>
+
+
+    <!-- Results Section -->
+
+    <section class="results-section">
+
+        <h2>Tourist Destinations</h2>
+
+        <p id="resultCount"></p>
+
+        <div id="placesContainer" class="places-container">
+            <div id="pagination"></div>
+
+        </div>
+
+    </section>
+
+
+    <!-- About Section -->
+
+    <section id="about">
+
+        <h2>About Our Project</h2>
+
+        <p>
+            Tourist Places Search and Ranking System
+            helps users discover tourist destinations
+            based on location, category, budget and rating.
+        </p>
+
+    </section>
+
+
+    <!-- Footer -->
+
+    <footer>
+
+        <p>
+            Tourist Places Search and Ranking System
+        </p>
+
+    </footer>
+
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
