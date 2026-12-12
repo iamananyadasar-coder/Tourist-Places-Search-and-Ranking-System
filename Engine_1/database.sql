@@ -198,3 +198,35 @@ SELECT * FROM tourist_places;
 -- Display all categories
 
 SELECT * FROM categories;
+
+
+
+
+
+
+
+-- Add 20 more tourist places (Total: 40)
+
+INSERT INTO tourist_places
+(place_name, location, estimated_budget, rating, recommended_duration, category_id)
+VALUES
+('Abbey Falls', 'Kodagu', 150, 4.5, 2, 6),
+('Shivanasamudra Falls', 'Mandya', 100, 4.6, 3, 6),
+('KRS Brindavan Gardens', 'Mandya', 100, 4.5, 3, 4),
+('Bannerghatta National Park', 'Bengaluru', 500, 4.4, 5, 8),
+('Gol Gumbaz', 'Vijayapura', 200, 4.6, 3, 1),
+('Kudremukh', 'Chikkamagaluru', 1200, 4.6, 6, 2),
+('Agumbe', 'Shivamogga', 800, 4.5, 4, 2),
+('Maravanthe Beach', 'Udupi', 200, 4.5, 3, 3),
+('Dharmasthala Temple', 'Dakshina Kannada', 100, 4.7, 3, 7),
+('Yana Caves', 'Uttara Kannada', 300, 4.5, 4, 9),
+('Srirangapatna', 'Mandya', 200, 4.5, 3, 1),
+('Chitradurga Fort', 'Chitradurga', 150, 4.6, 3, 1),
+('Ranganathittu Bird Sanctuary', 'Mandya', 300, 4.5, 3, 8),
+('St. Mary''s Island', 'Udupi', 500, 4.5, 3, 3),
+('Kaup Lighthouse', 'Udupi', 100, 4.4, 2, 1),
+('Dubare Elephant Camp', 'Kodagu', 500, 4.5, 4, 8),
+('Talakaveri', 'Kodagu', 200, 4.6, 3, 7),
+('Raja''s Seat', 'Kodagu', 50, 4.5, 2, 4),
+('Chennakesava Temple, Somanathapura', 'Mysuru', 100, 4.6, 2, 1),
+('Kittur Fort', 'Belagavi', 100, 4.4, 2, 1);
